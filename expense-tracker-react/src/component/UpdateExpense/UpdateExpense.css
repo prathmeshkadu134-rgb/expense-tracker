@@ -1,0 +1,52 @@
+.expense-wrapper {
+  max-width: 800px;
+  margin: 40px auto;
+}
+
+.back-btn {
+  padding: 10px 20px;
+  background-color: rgb(149, 165, 166);
+  color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.table-container {
+  background-color: rgb(255, 255, 255);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.table-container h2 {
+  color: rgb(44, 62, 80);
+}
+
+.expense-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.expense-table th {
+  background-color: rgb(44, 62, 80);
+  color: rgb(255, 255, 255);
+  padding: 12px;
+  text-align: left;
+}
+
+.expense-table td {
+  padding: 12px;
+  border-bottom: 1px solid rgb(221, 221, 221);
+}
+
+.edit-action-btn {
+  padding: 6px 12px;
+  background-color: rgb(243, 156, 18);
+  color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
